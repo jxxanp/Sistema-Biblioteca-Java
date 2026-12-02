@@ -66,14 +66,31 @@ También puede ejecutarse mediante Maven si el entorno JavaFX está correctament
 
 Los archivos `libros.json`, `socios.json`, `prestamos.json` y `usuarios.json` se generan en la carpeta `data/` cuando la aplicación los necesita.
 
-## Prototipo visual
+## Recursos del proyecto
 
-[Consultar el prototipo en Figma](https://www.figma.com/design/OFMbu4yVUNail9MBvNmJ70)
+- **Prototipo visual:** [Consultar el prototipo en Figma](https://www.figma.com/design/OFMbu4yVUNail9MBvNmJ70).
+- **Documento técnico:** [Consultar el documento técnico (PDF)](documentacion/Documento-Tecnico.pdf).
+- **Documentación y recursos visuales:** [Consultar toda la documentación](documentacion/).
+- **Capturas de la aplicación:** [Ver capturas](documentacion/Capturas-Aplicacion/).
+- **Prototipo visual (imágenes):** [Ver imágenes del prototipo](documentacion/Prototipo-Figma/).
+- **Versiones del proyecto:** [Consultar versiones](versiones/).
 
-## Documento técnico
+## Organización del repositorio
 
-El documento técnico del proyecto describe los requisitos, el diseño, la arquitectura, los diagramas UML, las interfaces y las instrucciones de ejecución.
-
----
+```text
+Sistema-Biblioteca-Java/
+├── README.md
+├── documentacion/
+│   ├── Documento-Tecnico.pdf
+│   ├── Prototipo-Figma/
+│   └── Capturas-Aplicacion/
+└── versiones/
+    ├── README.md
+    ├── V01.zip
+    ├── V02.zip
+    ├── V03.zip
+    ├── V04.zip
+    └── V05-Final.zip
+```
 
 Proyecto desarrollado como trabajo final de la asignatura Programación III.
