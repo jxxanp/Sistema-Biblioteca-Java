@@ -13,7 +13,7 @@ Aplicación de escritorio desarrollada en **JavaFX** para administrar libros, so
 1. Clona o descarga este repositorio.
 2. Abre la carpeta **`sistema_biblioteca`**, es decir, la que contiene este archivo y `pom.xml`.
 3. Espera a que IntelliJ importe el proyecto Maven y descargue las dependencias.
-4. Ejecuta la clase `main.Launcher).
+4. Ejecuta la clase `main.Launcher`.
 
 ## Ejecutar con Maven
 
