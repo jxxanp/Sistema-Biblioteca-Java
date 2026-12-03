@@ -50,7 +50,7 @@ Se utilizan los patrones **Adapter**, **Strategy** y **Facade**, además de inte
 1. Instala un JDK 17 o superior.
 2. Abre en IntelliJ IDEA la carpeta `sistema_biblioteca/`, que contiene el archivo `pom.xml`.
 3. Espera a que Maven descargue las dependencias.
-4. Ejecuta `main.Launcher) como aplicación Java. También puedes ejecutar el proyecto con el objetivo `javafx:run` de Maven.
+4. Ejecuta `main.Launcher` como aplicación Java. También puedes ejecutar el proyecto con el objetivo `javafx:run` de Maven.
 5. Accede con las credenciales de demostración.
 
 ### Credenciales de demostración
