@@ -49,11 +49,9 @@ La contraseña se guarda en texto plano en los datos locales. Es una simplificac
 
 Los archivos `libros.json`, `socios.json`, `prestamos.json` y `usuarios.json` se generan automáticamente en `data/`. Para reiniciar los datos de prueba, cierra la aplicación y elimina esos archivos JSON. El usuario de demostración se crea nuevamente al iniciar.
 
-## Integrantes
+## Autor
 
 - Juan Paulo Lugo Rico
-- Ever Luis Furnieles Hernández
-- Ángela Sofía Cermeño Morelos
 
 **Docente:** Eduar Andrés Barón Espitia  
 **Asignatura:** Programación III — Ingeniería de Sistemas, Universidad de Córdoba, sede Lorica.
