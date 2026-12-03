@@ -1,0 +1,149 @@
+.root { -fx-font-size: 14px; -fx-text-fill: #0F172A; }
+
+.contenido { -fx-background-color: #F1F5F9; }
+.texto-secundario { -fx-text-fill: #64748B; -fx-font-size: 13px; }
+.texto-error { -fx-text-fill: #DC2626; -fx-font-size: 12px; }
+.titulo-pagina { -fx-font-size: 26px; -fx-font-weight: bold; -fx-text-fill: #0F172A; }
+.subtitulo { -fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: #0F172A; }
+.etiqueta-campo { -fx-font-size: 12px; -fx-font-weight: bold; -fx-text-fill: #64748B; }
+
+.tarjeta {
+    -fx-background-color: white;
+    -fx-border-color: #CBD5E1;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-padding: 16 20 16 20;
+}
+.stat-valor { -fx-font-size: 30px; -fx-font-weight: bold; }
+.valor-azul { -fx-text-fill: #2563EB; }
+.valor-rojo { -fx-text-fill: #DC2626; }
+
+/* Menu lateral */
+.menu-lateral { -fx-background-color: #1E3A5F; }
+.marca-titulo { -fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: white; }
+.marca-sub { -fx-font-size: 12px; -fx-text-fill: #93C5FD; }
+.nav-item {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-font-size: 15px;
+    -fx-padding: 11 14 11 14;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+.nav-item:hover { -fx-background-color: #284B78; }
+.nav-activo, .nav-activo:hover { -fx-background-color: #2F5D8F; -fx-font-weight: bold; }
+
+/* Botones */
+.boton-primario {
+    -fx-background-color: #2563EB;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 10 16 10 16;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+.boton-primario:hover { -fx-background-color: #1D4ED8; }
+.boton-secundario {
+    -fx-background-color: white;
+    -fx-text-fill: #0F172A;
+    -fx-font-weight: bold;
+    -fx-padding: 10 16 10 16;
+    -fx-background-radius: 6;
+    -fx-border-color: #CBD5E1;
+    -fx-border-radius: 6;
+    -fx-cursor: hand;
+}
+.boton-peligro {
+    -fx-background-color: #DC2626;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 10 16 10 16;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+
+/* Campos */
+.text-field, .password-field {
+    -fx-background-color: white;
+    -fx-border-color: #CBD5E1;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 9 12 9 12;
+    -fx-font-size: 14px;
+}
+.text-field:focused, .password-field:focused { -fx-border-color: #2563EB; }
+.text-field.campo-error, .password-field.campo-error { -fx-border-color: #DC2626; }
+
+/* Barra de estado */
+.barra-estado { -fx-background-color: #E2E8F0; -fx-padding: 6 14 6 14; }
+.barra-estado .label { -fx-font-size: 12px; }
+.punto-info { -fx-fill: #2563EB; }
+.punto-ok { -fx-fill: #16A34A; }
+.punto-error { -fx-fill: #DC2626; }
+
+/* Login */
+.panel-marca { -fx-background-color: #1E3A5F; }
+.login-marca { -fx-font-size: 48px; -fx-font-weight: bold; -fx-text-fill: white; }
+.login-curso { -fx-font-size: 18px; -fx-text-fill: #93C5FD; }
+.login-lema { -fx-font-size: 16px; -fx-text-fill: #E2E8F0; }
+.login-titulo { -fx-font-size: 24px; -fx-font-weight: bold; }
+
+/* Tablas */
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #CBD5E1;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+}
+.table-view .column-header-background { -fx-background-color: #E2E8F0; -fx-background-radius: 10 10 0 0; }
+.table-view .column-header, .table-view .filler {
+    -fx-background-color: transparent;
+    -fx-size: 38px;
+    -fx-border-color: transparent;
+}
+.table-view .column-header .label {
+    -fx-text-fill: #64748B;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_LEFT;
+}
+.table-row-cell { -fx-cell-size: 40px; -fx-border-color: transparent; -fx-background-color: white; }
+.table-row-cell:odd { -fx-background-color: #F8FAFC; }
+.table-row-cell:selected { -fx-background-color: #DBEAFE; }
+.table-cell { -fx-border-color: transparent; -fx-padding: 0 0 0 12; -fx-alignment: CENTER_LEFT; -fx-text-fill: #0F172A; -fx-font-size: 13px; }
+
+/* Insignias de estado */
+.badge { -fx-font-size: 11px; -fx-font-weight: bold; -fx-padding: 3 8 3 8; -fx-background-radius: 10; }
+.badge-activo { -fx-background-color: #DBEAFE; -fx-text-fill: #1D4ED8; }
+.badge-vencido { -fx-background-color: #FEE2E2; -fx-text-fill: #B91C1C; }
+.badge-devuelto { -fx-background-color: #DCFCE7; -fx-text-fill: #166534; }
+
+/* Listas desplegables */
+.combo-box-base {
+    -fx-background-color: white;
+    -fx-border-color: #CBD5E1;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 3 0 3 0;
+}
+.combo-box-base:focused { -fx-border-color: #2563EB; }
+.combo-box .list-cell { -fx-padding: 6 12 6 12; -fx-font-size: 14px; -fx-text-fill: #0F172A; }
+.combo-box-base > .text-field {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 6 12 6 12;
+}
+.combo-box-popup .list-view .list-cell:filled:hover { -fx-background-color: #DBEAFE; -fx-text-fill: #0F172A; }
+.combo-box-popup .list-view .list-cell:filled:selected { -fx-background-color: #DBEAFE; -fx-text-fill: #0F172A; }
+
+/* Campos de solo lectura y casillas */
+.text-field.campo-solo-lectura { -fx-background-color: #F1F5F9; -fx-text-fill: #64748B; }
+.check-box { -fx-font-size: 13px; }
+
+/* Insignias de libros */
+.badge-disponible { -fx-background-color: #DCFCE7; -fx-text-fill: #166534; }
+.badge-prestado { -fx-background-color: #FEF3C7; -fx-text-fill: #92400E; }
+
+/* Filas vacias de las tablas sin rayas */
+.table-row-cell:empty, .table-row-cell:empty:odd { -fx-background-color: white; }
+.table-row-cell:empty .table-cell { -fx-border-color: transparent; }
