@@ -1,34 +1,66 @@
-# Sistema de Biblioteca — Proyecto Final de Programación III
+# Sistema de Biblioteca — Código fuente
 
-Aplicación de escritorio en Java (JavaFX) para administrar libros, socios y préstamos.
-Los datos se guardan en archivos JSON dentro de la carpeta `data/` (sin base de datos).
+Aplicación de escritorio desarrollada en **JavaFX** para administrar libros, socios y préstamos. Los datos se almacenan localmente en archivos JSON mediante Gson; no utiliza una base de datos SQL.
 
 ## Requisitos
-- JDK 17 o superior (recomendado 21)
-- IntelliJ IDEA (o cualquier IDE con soporte Maven)
-- Conexión a internet la primera vez, para que Maven descargue JavaFX y Gson
 
-## Cómo ejecutar
-1. Abrir la carpeta del proyecto (la que contiene `pom.xml`) en IntelliJ y cargar Maven.
-2. Ejecutar la clase `main.Launcher` (no `main.App`).
-3. Iniciar sesión con el usuario `admin` y la contraseña `admin123`.
+- JDK 17 o superior (recomendado: JDK 21).
+- Maven 3.8 o superior, o IntelliJ IDEA con integración Maven.
+- Conexión a internet durante la primera compilación para descargar dependencias.
 
-## Estructura
-- `model/`: entidades (`Libro`, `Socio`, `Prestamo`, `Usuario`) e interfaces `Identificable` y `Buscable`
-- `persistence/`: `AlmacenamientoDatos` y `GsonJsonAdapter` (patrón Adapter)
-- `service/`: reglas de negocio, `EstrategiaBusqueda` (patrón Strategy) y `BibliotecaFacade` (patrón Facade)
-- `ui/`: pantallas JavaFX y componentes reutilizables
-- `utils/`: `Validador`, `Validaciones` y `GeneradorId`
-- `main/`: `App` y `Launcher`
+## Abrir y ejecutar en IntelliJ IDEA
 
-## Datos
-Los archivos `libros.json`, `socios.json`, `prestamos.json` y `usuarios.json` se crean solos en `data/`.
-Para empezar desde cero, cerrar la aplicación y borrar los `.json` de esa carpeta
-(el usuario `admin` se vuelve a crear automáticamente).
+1. Clona o descarga este repositorio.
+2. Abre la carpeta **`sistema_biblioteca`**, es decir, la que contiene este archivo y `pom.xml`.
+3. Espera a que IntelliJ importe el proyecto Maven y descargue las dependencias.
+4. Ejecuta la clase `main.Launcher).
+
+## Ejecutar con Maven
+
+Desde una terminal ubicada en esta carpeta:
+
+```bash
+mvn clean javafx:run
+```
+
+El plugin de JavaFX está configurado para iniciar la aplicación mediante `main.Launcher`.
+
+## Acceso de demostración
+
+- **Usuario:** `admin`
+- **Contraseña inicial:** `admin123`
+
+La contraseña se guarda en texto plano en los datos locales. Es una simplificación académica y no debe utilizarse para proteger información real.
+
+## Estructura del código
+
+| Paquete | Contenido |
+|---|---|
+| `main/` | Clases de inicio `App` y `Launcher`. |
+| `model/` | Entidades e interfaces del dominio. |
+| `persistence/` | Almacenamiento JSON y adaptador Gson. |
+| `service/` | Servicios, reglas de negocio, búsquedas y fachada. |
+| `ui/` | Vistas y componentes de JavaFX. |
+| `utils/` | Validaciones y generación de identificadores. |
+| `resources/` | Hoja de estilos CSS. |
+| `data/` | Archivos JSON creados durante la ejecución. |
+
+## Datos locales
+
+Los archivos `libros.json`, `socios.json`, `prestamos.json` y `usuarios.json` se generan automáticamente en `data/`. Para reiniciar los datos de prueba, cierra la aplicación y elimina esos archivos JSON. El usuario de demostración se crea nuevamente al iniciar.
 
 ## Integrantes
+
 - Juan Paulo Lugo Rico
 - Ever Luis Furnieles Hernández
 - Ángela Sofía Cermeño Morelos
 
-Docente: Eduar Andrés Barón Espitia
+**Docente:** Eduar Andrés Barón Espitia  
+**Asignatura:** Programación III — Ingeniería de Sistemas, Universidad de Córdoba, sede Lorica.
+
+## Documentación del repositorio
+
+- [Documento técnico](../documentacion/Documento-Tecnico.pdf).
+- [Recursos visuales y capturas](../documentacion/).
+- [Prototipo interactivo en Figma](https://www.figma.com/design/OFMbu4yVUNail9MBvNmJ70).
+- [Versiones del desarrollo](../versiones/README.md).
