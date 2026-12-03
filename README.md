@@ -12,7 +12,7 @@ Aplicación de escritorio desarrollada en **Java y JavaFX** para la gestión de 
 | Sede | Lorica, Córdoba, Colombia |
 | Periodo | 2026-2 |
 | Docente | Eduar Andrés Barón Espitia |
-| Integrantes | Juan Paulo Lugo Rico, Ever Luis Furnieles Hernández y Ángela Sofía Cermeño Morelos |
+| Autor | Juan Paulo Lugo Rico |
 
 ## Funcionalidades
 
